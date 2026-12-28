@@ -1,0 +1,15 @@
+NOVEDADES
+
+Bienvenidos.
+
+Las novedades y correcciones que hemos incorporado a esta aplicación son las siguientes:
+
+• Conversión de audio a video:
+Ahora es posible convertir un proyecto de audio en un video mediante la selección de una o varias imágenes. Las imágenes seleccionadas se incorporarán al resultado audiovisual para crear un video a partir del audio.
+
+• Control independiente de volumen:
+Se han añadido controles para ajustar de manera independiente los niveles de volumen de los efectos de sonido, la música y la voz. Esto permite personalizar la mezcla de audio y adaptar el resultado a las preferencias de cada usuario.
+
+Seguimos trabajando para mejorar la experiencia de uso, ampliar las herramientas disponibles y ofrecer una aplicación cada vez más completa y profesional.
+
+Gracias por utilizar nuestra aplicación.
